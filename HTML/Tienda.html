@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta name="refresh" content="30">
+        <meta name="viewpart" content="width=device-width, initial scale=1.0">
+        <link rel="stylesheet" href="../CSS/Repos.css">
+        <link rel="icon" href="../logo.ico">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <script src="../JS/App.js" async></script>
+        <title>Tienda</title>
+    </head>
+    <body>
+        <br>
+        <div class="fondo">
+            <br>
+            <h2 class="texto">Reposter&iacute;a "ZuliMar"</h2>
+            <br>
+            <p class="texto"><img src="../IMG/logon.png" height="200" width="200"></p>
+        </div>
+        <br>
+        <nav>
+            <ul class="menuh">
+                <li><a href="Pag_Principal.php">Inicio</a></li>
+                <li>
+                    <a href="">Contactenos</a>
+                    <ul class="menuv">
+                        <li class="fle"><img src="../IMG/wlogo.png" height="50" width="50"><a href="">7773472320</a></li>
+                        <li class="fle"><img src="../IMG/flogo.png" height="50" width="50"><a href="https://www.facebook.com/profile.php?id=100086767386690">Facebook</a></li>
+                        <li class="fle"><img src="../IMG/flogo.png" height="50" width="50"><a href="https://www.facebook.com/Zuli.reposteria">Facebook</a></li>
+                        <li class="fle"><a href="https://goo.gl/maps/pGmB9SpqLQqMWaAk9">Ubicaci&oacute;n</a></li>
+                    </ul>
+                </li>
+                <li><a href="../HTML/Conocenos.html">Conocenos</a></li>
+                <li><a href="../HTML/Tienda.html">Tienda</a></li>
+                <li><a href="CerrarSesion.php">Cerrar Sesi&oacute;n</a></li>
+                <li><a href="../HTML/Opciones_Cuenta.html">Cuenta</a></li>
+            </ul>
+        </nav>
+        <section class="contenedor">
+            <div class="contenedor-items">
+                <div class="item">
+                    <span class="titulo-item">Cakesycles</span>
+                    <img src="../IMG/Cake.jpg" class="img-item">
+                    <span class="precio-item">$35 c/u</span>
+                    <button class="boton-item">Agregar al Carrito</button>
+                </div>
+                <div class="item">
+                    <span class="titulo-item">Chocobombas</span>
+                    <img src="../IMG/Choc.jpg" class="img-item">
+                    <span class="precio-item">$150</span>
+                    <button class="boton-item">Agregar al Carrito</button>
+                </div>
+                <div class="item">
+                    <span class="titulo-item">Conchas</span>
+                    <img src="../IMG/Conch.jpg" class="img-item">
+                    <span class="precio-item">$13 c/u</span>
+                    <button class="boton-item">Agregar al Carrito</button>
+                </div>
+                <div class="item">
+                    <span class="titulo-item">Empanadas</span>
+                    <img src="../IMG/Empa.jpg" class="img-item">
+                    <span class="precio-item">$15 c/u</span>
+                    <button class="boton-item">Agregar al Carrito</button>
+                </div>
+                <div class="item">
+                    <span class="titulo-item">Flanes</span>
+                    <img src="../IMG/Flan.jpg" class="img-item">
+                    <span class="precio-item">$280</span>
+                    <button class="boton-item">Agregar al Carrito</button>
+                </div>
+                <div class="item">
+                    <span class="titulo-item">Galletas</span>
+                    <img src="../IMG/Galle.jpg" class="img-item">
+                    <span class="precio-item">$60 Domo</span>
+                    <button class="boton-item">Agregar al Carrito</button>
+                </div>
+                <div class="item">
+                    <span class="titulo-item">Gelatinas Individuales</span>
+                    <img src="../IMG/GelaI.jpg" class="img-item">
+                    <span class="precio-item">$16 c/u</span>
+                    <button class="boton-item">Agregar al Carrito</button>
+                </div>
+                <div class="item">
+                    <span class="titulo-item">Manzanas Envinadas</span>
+                    <img src="../IMG/Manza.jpg" class="img-item">
+                    <span class="precio-item">$28 c/u</span>
+                    <button class="boton-item">Agregar al Carrito</button>
+                </div>
+            </div>
+            <div class="carrito">
+                <div class="header-carrito">
+                    <h2>Tu Carrito</h2>
+                </div>
+                <div class="carrito-items">
+                    <!--
+                    <div class="carrito-item">
+                        <img src="../IMG/Cake.jpg" width="80px">
+                        <div class="carrito-item-detalles">
+                            <span class="carrito-item-titulo">Cakesycles</span>
+                            <div class="selector-cantidad">
+                                <i class="fa-solid fa-minus restar-cantidad"></i>
+                                <input type="text" value="1" class="carrito-item-cantidad" disabled>
+                                <i class="fa-solid fa-plus sumar-cantidad"></i>
+                            </div>
+                            <span class="carrito-item-precio">$35</span>
+                        </div>
+                        <span class="btn-eliminar">
+                            <i class="fa-solid fa-trash"></i>
+                        </span>
+                    </div>
+                    <div class="carrito-item">
+                        <img src="../IMG/Choc.jpg" width="80px">
+                        <div class="carrito-item-detalles">
+                            <span class="carrito-item-titulo">Chocobombas</span>
+                            <div class="selector-cantidad">
+                                <i class="fa-solid fa-minus restar-cantidad"></i>
+                                <input type="text" value="2" class="carrito-item-cantidad" disabled>
+                                <i class="fa-solid fa-plus sumar-cantidad"></i>
+                            </div>
+                            <span class="carrito-item-precio">$150</span>
+                        </div>
+                        <span class="btn-eliminar">
+                            <i class="fa-solid fa-trash"></i>
+                        </span>
+                    </div>
+                    -->
+                </div>
+                <div class="carrito-total">
+                    <div class="fila">
+                        <strong>Tu Total</strong>
+                        <span class="carrito-precio-total">
+                            $
+                        </span>
+                    </div>
+                    <button class="btn-pagar">Pagar<i class="fa-solid fa-bag-shopping"></i></button>
+                </div>
+            </div>
+        </section>
+        <br>
+        <footer class="noms">
+            <br>
+            <h2 class="texto">Nombre de los Programadores</h2>
+            <h4 class="texto">Fuentes Mart&iacute;nez Yahir</h4>
+            <h4 class="texto">Aranda Ramirez Dira Mariel</h4>
+            <h4 class="texto">Lagunas Bernardo Yatziri</h4>
+            <h4 class="texto">6105</h4>
+            <br>
+        </footer>
+    </body>
+</html>
